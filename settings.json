@@ -26,6 +26,5 @@
   "theme": "dark",
   "extensions": [
     "-builtin:mcp"
-  ],
-  "deviceId": "e8a064cd-a03a-4adb-8a84-a82f63fe8279"
+  ]
 }
