@@ -53,7 +53,9 @@
       "links *": "ask",
       "*/links *": "ask",
       "elinks *": "ask",
-      "*/elinks *": "ask"
+      "*/elinks *": "ask",
+      "zsh -lc *": { "action": "deny", "reason": "Run commands directly instead of using zsh -lc wrappers." },
+      "*/zsh -lc *": { "action": "deny", "reason": "Run commands directly instead of using zsh -lc wrappers." }
     },
     "mcp": "allow",
     "skill": "allow",
