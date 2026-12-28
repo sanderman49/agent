@@ -6,7 +6,7 @@
   "defaultThinkingLevel": "medium",
   "enableInstallTelemetry": false,
   "followUpMode": "all",
-  "lastChangelogVersion": "1.7.0",
+  "lastChangelogVersion": "1.9.0",
   "packages": [
     "npm:pi-web-access",
     "npm:pi-subagents",
@@ -20,7 +20,8 @@
     "npm:@juicesharp/rpiv-ask-user-question",
     "npm:pi-caveman",
     "npm:pi-powerline-footer",
-    "npm:@dietrichgebert/ponytail"
+    "npm:@dietrichgebert/ponytail",
+    "npm:@narumitw/pi-plan-mode"
   ],
   "quietStartup": true,
   "steeringMode": "all",
@@ -32,8 +33,9 @@
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
     "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1",
-    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "46.1.0",
-    "{\"source\":\"npm:@narumitw/pi-usage\",\"scope\":\"user\"}": "0.70.4",
-    "{\"source\":\"npm:pi-powerline-footer\",\"scope\":\"user\"}": "0.22.0"
+    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "49.0.0",
+    "{\"source\":\"npm:@narumitw/pi-usage\",\"scope\":\"user\"}": "0.71.1",
+    "{\"source\":\"npm:pi-powerline-footer\",\"scope\":\"user\"}": "0.22.0",
+    "{\"source\":\"npm:@narumitw/pi-plan-mode\",\"scope\":\"user\"}": "0.65.0"
   }
 }

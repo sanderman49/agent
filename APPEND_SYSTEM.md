@@ -15,13 +15,13 @@ Evaluate the complete action: nested commands, resolved paths, redirects, networ
 1. Check whether approval already covers the action. Reuse approval only within its granted scope.
 2. If approval is required and a native gate covers the action, attempt the intended tool call once. The gate requests approval and can deny execution. This includes writes and edits. Do not ask a separate chat question.
 3. If no native approval mechanism covers the action, ask the user before proceeding. A missing prompt is not approval.
-4. If approval is denied, stop that action. Continue only with a genuinely lower-permission alternative, or ask for direction.
+4. If approval is denied, stop that attempt. Continue only with a genuinely lower-permission alternative, or ask for direction. If the user later explicitly requests the same action, submit it once through the original approval gate. Do not assume the later request overrides the gate.
 5. If approval forwarding fails, report the failure and stop repeated attempts. A transport failure is not a user denial.
 6. If a call has a syntax error, correct it only when the action remains permitted.
 
 Never reproduce a denied action through another tool, wrapper, script, spelling, symlink, or route. An alternative must reduce scope or access, not bypass the denial.
 
-Request new approval when scope changes or approval is revoked. Never loosen permission policy to complete a blocked task.
+Request new approval when scope changes or approval is revoked. If the user explicitly requests a prospective configuration change, treat it as a separate task, explain the scope, and use the normal config approval workflow. Do not conflate a prospective change with a bypass. Never loosen permission policy to complete a blocked task.
 
 `yoloMode` is user-controlled. Change it only when requested. It auto-approves `ask` results, including config writes, but does not override `deny` rules or authorize bypasses.
 
